@@ -17,7 +17,7 @@ DCGAN uses convolutional neural networks for both the generator and discriminato
 
 **Generated Samples**
 
-![DCGAN Generated Samples](images/DCGAN/samples_all_epochsv3.png)
+![DCGAN Generated Samples](images/DCGAN/generatedv3.png)
 
 ### 2. Wasserstein GAN with Gradient Penalty (WGAN-GP)
 
@@ -32,7 +32,7 @@ Implemented concepts:
 
 **Generated Samples**
 
-![WGAN-GP Generated Samples](images/WGAN/WGANsamples_all_epochsv1.png)
+![WGAN-GP Generated Samples](images/WGAN/generatedv1.png)
 
 ## Training Results
 
