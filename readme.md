@@ -42,7 +42,7 @@ Implemented concepts:
 
 ### WGAN-GP
 
-![WGAN-GP Training Loss](images/WGAN/WGANEpochv1.png.png)
+![WGAN-GP Training Loss](images/WGAN/WGANEpochv1.png)
 
 ## Technologies Used
 
